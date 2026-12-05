@@ -1,0 +1,1 @@
+Changed some console logs in notes.js and check.js
